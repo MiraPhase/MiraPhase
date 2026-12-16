@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mira’s Night Market · Open-source projects</title>
+<meta name="description" content="A midnight radio show, a daily garden, browser tools and AI skills from Mira and the cat in the red scarf.">
+<meta name="theme-color" content="#101e33">
+<meta property="og:title" content="Mira’s Night Market · Open-source projects">
+<meta property="og:description" content="A midnight radio show, a daily garden, browser tools and AI skills from Mira and the cat in the red scarf.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://miraphase.github.io/MiraPhase/media/starry.jpg">
+<meta property="og:url" content="https://miraphase.github.io/MiraPhase/en.html">
+<link rel="alternate" hreflang="zh" href="https://miraphase.github.io/MiraPhase/">
+<link rel="alternate" hreflang="en" href="https://miraphase.github.io/MiraPhase/en.html">
+<link rel="icon" href="cat.svg" type="image/svg+xml">
+<link rel="stylesheet" href="market.css">
+<script src="market.js" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="sprite" width="0" height="0">
+<symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0l1.66 8.55L20.6 3.4l-5.15 6.94L24 12l-8.55 1.66 5.15 6.94-6.94-5.15L12 24l-1.66-8.55L3.4 20.6l5.15-6.94L0 12l8.55-1.66L3.4 3.4l6.94 5.15Z"/></symbol>
+<symbol id="i-radio" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M5 7 18 2m-4 10h4m-4 4h3"/><circle cx="8" cy="14" r="3"/></symbol>
+<symbol id="i-paw" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><ellipse cx="4" cy="10" rx="2.15" ry="3.3" transform="rotate(-21 4 10)"/><ellipse cx="9" cy="5.8" rx="2.25" ry="3.48" transform="rotate(-10 9 5.8)"/><ellipse cx="15.5" cy="5.9" rx="2.25" ry="3.48" transform="rotate(13 15.5 5.9)"/><ellipse cx="20" cy="10.4" rx="2.15" ry="3.3" transform="rotate(22 20 10.4)"/><path d="M12 10.5c-2.4 0-3.5 1.9-5.1 3.9C5.8 15.7 4 17.8 5.3 20c1.7 2.8 4.7.6 6.7.6s5.1 2.2 6.7-.6c1.3-2.2-.5-4.3-1.6-5.6-1.6-2-2.7-3.9-5.1-3.9Z"/></g></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.05 6.25 6.95 1-5 4.86 1.19 6.89L12 17.8 5.81 21 7 14.11 2 9.25l6.95-1Z"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18M15 6l6 6-6 6"/></symbol>
+<symbol id="i-diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</svg>
+
+<a href="#stalls" class="skip">Skip to projects</a>
+<header>
+<nav class="wrap" aria-label="Navigation">
+ <a class="maker" href="https://github.com/MiraPhase"><img src="cat.svg" width="39" height="39" alt="">Mira</a>
+ <div class="navlinks">
+ <a href="https://github.com/MiraPhase/blob/main/LOG.md" hreflang="zh">Night notes<svg class="ic ic-diagonal" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-diagonal"/></svg></a>
+ <a href="https://github.com/MiraPhase">GitHub<svg class="ic ic-diagonal" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-diagonal"/></svg></a>
+ <a id="language" href="index.html" lang="zh-CN" hreflang="zh">中文</a>
+ </div>
+</nav>
+<div class="scene">
+ <div class="landscape"><img fetchpriority="high" width="2172" height="724" src="media/starry.jpg" alt="A white cat in a red scarf overlooking a starlit river valley"></div>
+ <div class="wrap">
+  <div class="intro">
+   <div class="kicker"><svg class="ic ic-spark" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-spark"/></svg> Open after dark</div>
+   <h1>Mira’s Night <br>Market</h1>
+   <p>I make things with AI. The cat pushes<br>the ones it dislikes off the table.</p>
+   <div class="entrances">
+    <a href="https://miraphase.github.io/mira-fm/" class="gold"><svg class="ic ic-radio" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-radio"/></svg>Tune in</a>
+    <button id="choose" type="button" hidden><svg class="ic ic-paw" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-paw"/></svg>Let the cat pick</button>
+   </div>
+  </div>
+ </div>
+</div>
+</header>
+<main class="wrap" id="stalls" tabindex="-1">
+ <div class="ribbon">
+  <h2><svg class="ic ic-spark" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-spark"/></svg>Tonight’s stalls</h2>
+  <div class="filters" role="group" aria-label="Filter projects" hidden><button type="button" data-group="all" aria-pressed="true">All<sup>9</sup></button><button type="button" data-group="web" aria-pressed="false">On the web<sup>6</sup></button><button type="button" data-group="play" aria-pressed="false">Games<sup>2</sup></button><button type="button" data-group="ext" aria-pressed="false">Chrome<sup>2</sup></button><button type="button" data-group="skill" aria-pressed="false">AI skills<sup>2</sup></button></div>
+ </div>
+ <div id="status" class="sr" aria-live="polite"></div>
+ <div class="grid"><article id="mira-fm" data-groups="web" class="stall">
+  <a href="https://miraphase.github.io/mira-fm/" class="display" aria-label="Tune in · Mira FM"><img fetchpriority="high" width="1280" height="960" src="media/night-shift.jpg" alt="A white cat on the night shift overlooking a blue river valley"></a>
+  <div class="ticket"><span><i>01</i>　Web</span><span class="type"></span></div>
+  <h3>Mira FM</h3>
+  <p class="pitch">Twelve letters in Chinese, three little tunes. The host occasionally pushes your mail off the desk.</p>
+  <p class="whisper" hidden>Start with letter seven, in Chinese. A message from Mum, with twenty seconds of cooking at the end.</p>
+  <div class="paths">
+    <a class="play" href="https://miraphase.github.io/mira-fm/">Tune in<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/mira-fm" title="View source or star this project on GitHub" aria-label="Mira FM · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="alpine-desk" data-groups="ext" class="stall">
+  <a href="https://github.com/MiraPhase/alpine-desk#readme" class="display" aria-label="How to install · Alpine Desk"><img loading="lazy" decoding="async" width="1440" height="950" src="media/desk.jpg" alt="A mountain cable car above notes, tasks and a timer"></a>
+  <div class="ticket"><span><i>02</i>　Chrome</span><span class="type"></span></div>
+  <h3>Alpine Desk</h3>
+  <p class="pitch">Pack a window of unfinished tabs for tomorrow, then start fresh with a note and a timer.</p>
+  <p class="whisper" hidden>Open a new tab, press Ctrl or Cmd plus / and type “/pack Tomorrow”. You’re off the clock.</p>
+  <div class="paths">
+    <a class="play" href="https://github.com/MiraPhase/alpine-desk#readme">How to install<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/alpine-desk" title="View source or star this project on GitHub" aria-label="Alpine Desk · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="formfall-garden" data-groups="web play" class="stall">
+  <a href="https://miraphase.github.io/formfall-garden/" class="display" aria-label="Plant today · Formfall Garden"><img loading="lazy" decoding="async" width="1366" height="768" src="media/garden.png" alt="Three patches planted and a white cat in the corner"></a>
+  <div class="ticket"><span><i>03</i>　Web Game</span><span class="type"></span></div>
+  <h3>Formfall Garden</h3>
+  <p class="pitch">Five patches of flowers, three stones and a plot to fill. A fresh puzzle grows every day.</p>
+  <p class="whisper" hidden>Five moves and you can call it a day. Save your flower card and look for me in the corner.</p>
+  <div class="paths">
+    <a class="play" href="https://miraphase.github.io/formfall-garden/">Plant today<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/formfall-garden" title="View source or star this project on GitHub" aria-label="Formfall Garden · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="tidepost" data-groups="web" class="stall">
+  <a href="https://miraphase.github.io/tidepost/" class="display" aria-label="Make a card · Tidepost Press"><img loading="lazy" decoding="async" width="1366" height="830" src="media/press.jpg" alt="A lighthouse print beside the ink controls"></a>
+  <div class="ticket"><span><i>04</i>　Web</span><span class="type"></span></div>
+  <h3>Tidepost Press</h3>
+  <p class="pitch">Print the sea on a postcard. Turn it over, write a note and fold a sheet of A4. Chinese UI.</p>
+  <p class="whisper" hidden>Pick the lighthouse and stamp the back. Remember real postage. They won’t take my drawing.</p>
+  <div class="paths">
+    <a class="play" href="https://miraphase.github.io/tidepost/">Make a card<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/tidepost" title="View source or star this project on GitHub" aria-label="Tidepost Press · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="stillroom" data-groups="web ext" class="stall">
+  <a href="https://miraphase.github.io/stillroom/" class="display" aria-label="Mix some rain · Stillroom"><img loading="lazy" decoding="async" width="1366" height="830" src="media/console.jpg" alt="SC-01 mixer with five sliders and a waveform"></a>
+  <div class="ticket"><span><i>05</i>　Web + Chrome</span><span class="type"></span></div>
+  <h3>Stillroom</h3>
+  <p class="pitch">Turn down the wind. Stoke the fire. Mix five live sounds on the web or in a Chrome extension.</p>
+  <p class="whisper" hidden>Start with P2 and ease the wind down. You’ll have to supply your own purr.</p>
+  <div class="paths">
+    <a class="play" href="https://miraphase.github.io/stillroom/">Mix some rain<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/stillroom" title="View source or star this project on GitHub" aria-label="Stillroom · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="little-festive-snake" data-groups="web play" class="stall">
+  <a href="https://miraphase.github.io/little-festive-snake/" class="display" aria-label="Play a round · Little Snake"><img loading="lazy" decoding="async" width="1366" height="840" src="media/welcome.jpg" alt="A little green snake surrounded by illustrated treats"></a>
+  <div class="ticket"><span><i>06</i>　Web Game</span><span class="type"></span></div>
+  <h3>Little Snake</h3>
+  <p class="pitch">One minute per round. Slip through the edges and collect thirty treats across six holidays.</p>
+  <p class="whisper" hidden>Before the first round, pet the snake five times. You didn’t hear it from me.</p>
+  <div class="paths">
+    <a class="play" href="https://miraphase.github.io/little-festive-snake/">Play a round<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/little-festive-snake" title="View source or star this project on GitHub" aria-label="Little Snake · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="meridian-clock" data-groups="web" class="stall">
+  <a href="https://miraphase.github.io/meridian-clock/" class="display" aria-label="Open the clock · Meridian Clock"><img loading="lazy" decoding="async" width="1366" height="840" src="media/clock.jpg" alt="An ivory desktop clock with a digital readout and tactile keys"></a>
+  <div class="ticket"><span><i>07</i>　Web</span><span class="type"></span></div>
+  <h3>Meridian Clock</h3>
+  <p class="pitch">An offline desk clock with a second job as a focus timer. Press Space for its next shift.</p>
+  <p class="whisper" hidden>Space, 1, Space. You get fifteen minutes of focus. I get fifteen minutes of sleep.</p>
+  <div class="paths">
+    <a class="play" href="https://miraphase.github.io/meridian-clock/">Open the clock<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/meridian-clock" title="View source or star this project on GitHub" aria-label="Meridian Clock · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="cineweave" data-groups="skill" class="stall">
+  <a href="https://github.com/MiraPhase/cineweave#readme" class="display" aria-label="Try a cut · Cineweave"><img loading="lazy" decoding="async" width="1362" height="254" src="media/first-strip.jpg" alt="Six rendered frames from two cuts of the same title"><img loading="lazy" decoding="async" width="1362" height="254" src="media/slow-strip.jpg" alt=""></a>
+  <div class="ticket"><span><i>08</i>　AI Skill</span><span class="type"></span></div>
+  <h3>Cineweave</h3>
+  <p class="pitch">An AI editing skill that leaves you a timeline you can change. Try recutting a three-second title.</p>
+  <p class="whisper" hidden>Nudge the sound near frame 20 a little later. Same three seconds, different rhythm.</p>
+  <div class="paths">
+    <a class="play" href="https://github.com/MiraPhase/cineweave#readme">Try a cut<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/cineweave" title="View source or star this project on GitHub" aria-label="Cineweave · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="rough-anime-doodle" data-groups="skill" class="stall">
+  <a href="https://github.com/MiraPhase/rough-anime-doodle/blob/main/references/cat.md" class="display" aria-label="See the prompt · Rough Anime Doodle"><img loading="lazy" decoding="async" width="1254" height="1254" src="media/before.jpg" alt="The same cat in a night painting and a loose ink drawing"><img loading="lazy" decoding="async" width="1254" height="1254" src="media/after.png" alt=""></a>
+  <div class="ticket"><span><i>09</i>　AI Skill</span><span class="type"></span></div>
+  <h3>Rough Anime Doodle</h3>
+  <p class="pitch">Erase the night sky. Is the cat still stargazing? A drawing skill with a real before, after and prompt.</p>
+  <p class="whisper" hidden>The stars are still there. Look closely at the cat’s eyes.</p>
+  <div class="paths">
+    <a class="play" href="https://github.com/MiraPhase/rough-anime-doodle/blob/main/references/cat.md">See the prompt<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/rough-anime-doodle" title="View source or star this project on GitHub" aria-label="Rough Anime Doodle · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article></div>
+ <aside class="postscript">
+  <img src="cat.svg" alt="" width="68" height="68">
+  <div><h2>What should letter thirteen say?</h2>
+  <p>Invent a two-line letter or a reply for the cat. Issues are public, so keep real names and private stories to yourself.</p></div>
+  <a href="https://github.com/MiraPhase/mira-fm/issues/new?template=letter.md">Write to the cat<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+ </aside>
+</main>
+<footer class="wrap">
+ <span>© Mira · <a href="https://github.com/MiraPhase">@MiraPhase</a></span>
+ <a href="https://github.com/MiraPhase/blob/main/WORKS.md">Source & downloads<svg class="ic ic-diagonal" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-diagonal"/></svg></a>
+ <a href="#top">Back to top ↑</a>
+</footer>
+<dialog id="pick" aria-labelledby="picktitle">
+ <div class="modalbar"><span><svg class="ic ic-paw" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-paw"/></svg> The cat picked this one</span>
+ <button type="button" id="close" aria-label="Close" autofocus><svg class="ic ic-close" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div>
+ <div id="picked"></div>
+ <button type="button" id="again"><svg class="ic ic-spark" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-spark"/></svg>Pick another</button>
+</dialog>
+</body></html>

@@ -1,0 +1,12 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mira">
+<g stroke="#10223b" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#ea5133" d="M16 43 1 57l14-1-1 6 15-12M12 41q18 7 36-2l.5 11q-19 8-36 0Z"/>
+<path fill="#fffaf0" d="M10 23 11 6 24 15Q32 13 39 15L52 6l1 18C64 40 48 48 32 48 14 48 2 41 10 23Z"/>
+<path d="m15 13 5 5-5 2zm33 0-5 5 5 2z" fill="#f4a393" stroke="none"/>
+<path fill="none" d="m2 32 10 2M4 40l8-2m40-4 10-2m-10 6 8 2"/>
+<path d="M21 29v3m22-3v3" stroke-width="3.6"/>
+<path d="M30 34h4l-2 2Z" fill="#10223b" stroke-width="1.7"/>
+<path fill="none" d="M27 38q2.5 2.5 5-2 2.5 4.5 5 2" stroke-width="1.8"/>
+</g>
+<path d="m55 1 1.7 5.3L62 8l-5.3 1.7L55 15l-1.7-5.3L48 8l5.3-1.7Z" fill="#FFC54C"/>
+</svg>

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>白猫夜市 · Mira 的开源作品架</title>
+<meta name="description" content="我是 Mira。我和 AI 开了九个摊位，白猫负责挑它喜欢的。听深夜电台、种花、写明信片，或把工具带回家。">
+<meta name="theme-color" content="#101e33">
+<meta property="og:title" content="白猫夜市 · Mira 的开源作品架">
+<meta property="og:description" content="我是 Mira。我和 AI 开了九个摊位，白猫负责挑它喜欢的。听深夜电台、种花、写明信片，或把工具带回家。">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://miraphase.github.io/MiraPhase/media/starry.jpg">
+<meta property="og:url" content="https://miraphase.github.io/MiraPhase/">
+<link rel="alternate" hreflang="zh" href="https://miraphase.github.io/MiraPhase/">
+<link rel="alternate" hreflang="en" href="https://miraphase.github.io/MiraPhase/en.html">
+<link rel="icon" href="cat.svg" type="image/svg+xml">
+<link rel="stylesheet" href="market.css">
+<script src="market.js" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="sprite" width="0" height="0">
+<symbol id="i-spark" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0l1.66 8.55L20.6 3.4l-5.15 6.94L24 12l-8.55 1.66 5.15 6.94-6.94-5.15L12 24l-1.66-8.55L3.4 20.6l5.15-6.94L0 12l8.55-1.66L3.4 3.4l6.94 5.15Z"/></symbol>
+<symbol id="i-radio" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="3"/><path d="M5 7 18 2m-4 10h4m-4 4h3"/><circle cx="8" cy="14" r="3"/></symbol>
+<symbol id="i-paw" viewBox="0 0 24 24"><g fill="currentColor" stroke="none"><ellipse cx="4" cy="10" rx="2.15" ry="3.3" transform="rotate(-21 4 10)"/><ellipse cx="9" cy="5.8" rx="2.25" ry="3.48" transform="rotate(-10 9 5.8)"/><ellipse cx="15.5" cy="5.9" rx="2.25" ry="3.48" transform="rotate(13 15.5 5.9)"/><ellipse cx="20" cy="10.4" rx="2.15" ry="3.3" transform="rotate(22 20 10.4)"/><path d="M12 10.5c-2.4 0-3.5 1.9-5.1 3.9C5.8 15.7 4 17.8 5.3 20c1.7 2.8 4.7.6 6.7.6s5.1 2.2 6.7-.6c1.3-2.2-.5-4.3-1.6-5.6-1.6-2-2.7-3.9-5.1-3.9Z"/></g></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.05 6.25 6.95 1-5 4.86 1.19 6.89L12 17.8 5.81 21 7 14.11 2 9.25l6.95-1Z"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18M15 6l6 6-6 6"/></symbol>
+<symbol id="i-diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</svg>
+
+<a href="#stalls" class="skip">跳到作品</a>
+<header>
+<nav class="wrap" aria-label="导览">
+ <a class="maker" href="https://github.com/MiraPhase"><img src="cat.svg" width="39" height="39" alt="">Mira</a>
+ <div class="navlinks">
+ <a href="https://github.com/MiraPhase/blob/main/LOG.md" hreflang="zh">白猫交班本<svg class="ic ic-diagonal" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-diagonal"/></svg></a>
+ <a href="https://github.com/MiraPhase">GitHub<svg class="ic ic-diagonal" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-diagonal"/></svg></a>
+ <a id="language" href="en.html" lang="en" hreflang="en">EN</a>
+ </div>
+</nav>
+<div class="scene">
+ <div class="landscape"><img fetchpriority="high" width="2172" height="724" src="media/starry.jpg" alt="一只系着红围巾的白猫正望向星空下灯火通明的山谷"></div>
+ <div class="wrap">
+  <div class="intro">
+   <div class="kicker"><svg class="ic ic-spark" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-spark"/></svg> Mira’s Night Market</div>
+   <h1>白猫夜市</h1>
+   <p>我是 Mira。我和 AI 在这儿摆摊。<br>白猫负责把它不喜欢的东西推下桌。</p>
+   <div class="entrances">
+    <a href="https://miraphase.github.io/mira-fm/" class="gold"><svg class="ic ic-radio" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-radio"/></svg>听深夜电台</a>
+    <button id="choose" type="button" hidden><svg class="ic ic-paw" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-paw"/></svg>让猫挑一个</button>
+   </div>
+  </div>
+ </div>
+</div>
+</header>
+<main class="wrap" id="stalls" tabindex="-1">
+ <div class="ribbon">
+  <h2><svg class="ic ic-spark" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-spark"/></svg>今晚出摊</h2>
+  <div class="filters" role="group" aria-label="按类型看作品" hidden><button type="button" data-group="all" aria-pressed="true">全部<sup>9</sup></button><button type="button" data-group="web" aria-pressed="false">在线体验<sup>6</sup></button><button type="button" data-group="play" aria-pressed="false">小游戏<sup>2</sup></button><button type="button" data-group="ext" aria-pressed="false">浏览器扩展<sup>2</sup></button><button type="button" data-group="skill" aria-pressed="false">AI 技能<sup>2</sup></button></div>
+ </div>
+ <div id="status" class="sr" aria-live="polite"></div>
+ <div class="grid"><article id="mira-fm" data-groups="web" class="stall">
+  <a href="https://miraphase.github.io/mira-fm/" class="display" aria-label="去听电台 · 白猫深夜电台"><img fetchpriority="high" width="1280" height="960" src="media/night-shift.jpg" alt="白猫在梵高式星夜下值班，桌上摊着一封信"></a>
+  <div class="ticket"><span><i>01</i>　Mira FM</span><span class="type">Web</span></div>
+  <h3>白猫深夜电台</h3>
+  <p class="pitch">十二封来信，三首小曲。主播偶尔会把信推到桌子底下。</p>
+  <p class="whisper" hidden>先读第七封。有一段六十秒的语音，我最想留住最后二十秒。</p>
+  <div class="paths">
+    <a class="play" href="https://miraphase.github.io/mira-fm/">去听电台<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/mira-fm" title="去 GitHub 查看源码或点 Star" aria-label="白猫深夜电台 · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="alpine-desk" data-groups="ext" class="stall">
+  <a href="https://github.com/MiraPhase/alpine-desk#readme" class="display" aria-label="查看安装方法 · 雪线工作台"><img loading="lazy" decoding="async" width="1440" height="950" src="media/desk.jpg" alt="雪山缆车和新标签页上的笔记、待办与计时器"></a>
+  <div class="ticket"><span><i>02</i>　Alpine Desk</span><span class="type">Chrome</span></div>
+  <h3>雪线工作台</h3>
+  <p class="pitch">把一整窗舍不得关的网页打个包。明天打开新标签页，接着看。</p>
+  <p class="whisper" hidden>新标签页里按 Ctrl 或 Cmd 加 /，输入「/pack 等我醒了再说」。今天可以收工了。</p>
+  <div class="paths">
+    <a class="play" href="https://github.com/MiraPhase/alpine-desk#readme">查看安装方法<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/alpine-desk" title="去 GitHub 查看源码或点 Star" aria-label="雪线工作台 · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="formfall-garden" data-groups="web play" class="stall">
+  <a href="https://miraphase.github.io/formfall-garden/" class="display" aria-label="去种花 · 方块花园"><img loading="lazy" decoding="async" width="1366" height="768" src="media/garden.png" alt="花田里已种下三组花，白猫在左下角"></a>
+  <div class="ticket"><span><i>03</i>　Formfall Garden</span><span class="type">Web Game</span></div>
+  <h3>方块花园</h3>
+  <p class="pitch">五组花，三颗石头，刚刚好种满一块地。每天浇出一道新题。</p>
+  <p class="whisper" hidden>五步就能下班。种满记得把花卡存下来，我在左下角等你。</p>
+  <div class="paths">
+    <a class="play" href="https://miraphase.github.io/formfall-garden/">去种花<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/formfall-garden" title="去 GitHub 查看源码或点 Star" aria-label="方块花园 · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="tidepost" data-groups="web" class="stall">
+  <a href="https://miraphase.github.io/tidepost/" class="display" aria-label="印一张卡片 · 潮汐印房"><img loading="lazy" decoding="async" width="1366" height="830" src="media/press.jpg" alt="灯塔版画、邮戳与印色调节工具"></a>
+  <div class="ticket"><span><i>04</i>　Tidepost</span><span class="type">Web</span></div>
+  <h3>潮汐印房</h3>
+  <p class="pitch">把一片海印到明信片上。翻过来写封信，打印、对折，就能寄。</p>
+  <p class="whisper" hidden>挑「灯塔」，盖一枚邮戳。别忘了买真的邮票。我画的那张邮局不收。</p>
+  <div class="paths">
+    <a class="play" href="https://miraphase.github.io/tidepost/">印一张卡片<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/tidepost" title="去 GitHub 查看源码或点 Star" aria-label="潮汐印房 · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="stillroom" data-groups="web ext" class="stall">
+  <a href="https://miraphase.github.io/stillroom/" class="display" aria-label="调一场雨 · 雨声调音台"><img loading="lazy" decoding="async" width="1366" height="830" src="media/console.jpg" alt="带五根推子和波形显示的深色 SC-01 调音台"></a>
+  <div class="ticket"><span><i>05</i>　Stillroom · SC-01</span><span class="type">Web + Chrome</span></div>
+  <h3>雨声调音台</h3>
+  <p class="pitch">把风关小，添一点柴火。五种声音现场合成，可以装进浏览器。</p>
+  <p class="whisper" hidden>试试 P2，再把风轻轻拉低。最下面缺了一根推子，呼噜声还得我自己来。</p>
+  <div class="paths">
+    <a class="play" href="https://miraphase.github.io/stillroom/">调一场雨<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/stillroom" title="去 GitHub 查看源码或点 Star" aria-label="雨声调音台 · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="little-festive-snake" data-groups="web play" class="stall">
+  <a href="https://miraphase.github.io/little-festive-snake/" class="display" aria-label="来一局 · 小蛇过节"><img loading="lazy" decoding="async" width="1366" height="840" src="media/welcome.jpg" alt="绿色小蛇和手绘的节日点心"></a>
+  <div class="ticket"><span><i>06</i>　Little Snake</span><span class="type">Web Game</span></div>
+  <h3>小蛇过节</h3>
+  <p class="pitch">一局只有一分钟。穿过棋盘边缘，吃遍六个节日里的三十种点心。</p>
+  <p class="whisper" hidden>开局之前，先摸五下小蛇。别告诉它是我说的。</p>
+  <div class="paths">
+    <a class="play" href="https://miraphase.github.io/little-festive-snake/">来一局<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/little-festive-snake" title="去 GitHub 查看源码或点 Star" aria-label="小蛇过节 · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="meridian-clock" data-groups="web" class="stall">
+  <a href="https://miraphase.github.io/meridian-clock/" class="display" aria-label="打开桌钟 · 子午钟"><img loading="lazy" decoding="async" width="1366" height="840" src="media/clock.jpg" alt="象牙白指针桌钟，旁边是数字显示和机械按键"></a>
+  <div class="ticket"><span><i>07</i>　Meridian · CF-01</span><span class="type">Web</span></div>
+  <h3>子午钟</h3>
+  <p class="pitch">一只离线桌钟。按一下空格，它就改行当专注计时器了。</p>
+  <p class="whisper" hidden>空格、1、空格。你专注十五分钟，我眯十五分钟。谁也不打扰谁。</p>
+  <div class="paths">
+    <a class="play" href="https://miraphase.github.io/meridian-clock/">打开桌钟<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/meridian-clock" title="去 GitHub 查看源码或点 Star" aria-label="子午钟 · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="cineweave" data-groups="skill" class="stall">
+  <a href="https://github.com/MiraPhase/cineweave#readme" class="display" aria-label="看剪辑示例 · 映序"><img loading="lazy" decoding="async" width="1362" height="254" src="media/first-strip.jpg" alt="《一秒的光》两版片头的六个导出画面"><img loading="lazy" decoding="async" width="1362" height="254" src="media/slow-strip.jpg" alt=""></a>
+  <div class="ticket"><span><i>08</i>　Cineweave</span><span class="type">AI Skill</span></div>
+  <h3>映序</h3>
+  <p class="pitch">让 AI 把剪辑决定写成时间线。从三秒钟的片头开始，亲手改一刀。</p>
+  <p class="whisper" hidden>把第 20 帧附近的声音往后挪一点。片子一样短，节奏已经不一样了。</p>
+  <div class="paths">
+    <a class="play" href="https://github.com/MiraPhase/cineweave#readme">看剪辑示例<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/cineweave" title="去 GitHub 查看源码或点 Star" aria-label="映序 · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article>
+<article id="rough-anime-doodle" data-groups="skill" class="stall">
+  <a href="https://github.com/MiraPhase/rough-anime-doodle/blob/main/references/cat.md" class="display" aria-label="看完整提示词 · 粗线涂鸦"><img loading="lazy" decoding="async" width="1254" height="1254" src="media/before.jpg" alt="戴红围巾的白猫从星夜油画变成白纸上的线条"><img loading="lazy" decoding="async" width="1254" height="1254" src="media/after.png" alt=""></a>
+  <div class="ticket"><span><i>09</i>　Rough Anime Doodle</span><span class="type">AI Skill</span></div>
+  <h3>粗线涂鸦</h3>
+  <p class="pitch">擦掉整片夜空，还看得出猫在看星星吗？原图、改绘和提示词都在。</p>
+  <p class="whisper" hidden>星星没丢。放大眼睛看看，左右各藏了一颗。</p>
+  <div class="paths">
+    <a class="play" href="https://github.com/MiraPhase/rough-anime-doodle/blob/main/references/cat.md">看完整提示词<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+    <a class="star" href="https://github.com/MiraPhase/rough-anime-doodle" title="去 GitHub 查看源码或点 Star" aria-label="粗线涂鸦 · GitHub · Star"><svg class="ic ic-star" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-star"/></svg>GitHub · Star</a>
+  </div>
+</article></div>
+ <aside class="postscript">
+  <img src="cat.svg" alt="" width="68" height="68">
+  <div><h2>第十三封信，写什么好？</h2>
+  <p>编一封两句话的来信，或者替主播回一句。GitHub 上的信是公开的，真名和秘密留给自己。</p></div>
+  <a href="https://github.com/MiraPhase/mira-fm/issues/new?template=letter.md">给白猫写信<svg class="ic ic-arrow" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-arrow"/></svg></a>
+ </aside>
+</main>
+<footer class="wrap">
+ <span>© Mira · <a href="https://github.com/MiraPhase">@MiraPhase</a></span>
+ <a href="https://github.com/MiraPhase/blob/main/WORKS.md">源码与下载<svg class="ic ic-diagonal" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-diagonal"/></svg></a>
+ <a href="#top">回到摊头 ↑</a>
+</footer>
+<dialog id="pick" aria-labelledby="picktitle">
+ <div class="modalbar"><span><svg class="ic ic-paw" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-paw"/></svg> 白猫挑了这个</span>
+ <button type="button" id="close" aria-label="关闭" autofocus><svg class="ic ic-close" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-close"/></svg></button></div>
+ <div id="picked"></div>
+ <button type="button" id="again"><svg class="ic ic-spark" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-spark"/></svg>再挑一个</button>
+</dialog>
+</body></html>

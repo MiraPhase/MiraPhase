@@ -1,0 +1,222 @@
+/* Mira · Night Market */
+:root {
+  --ink: #102039;
+  --sky: #0b1b32;
+  --paper: #fbf8f1;
+  --paper-light: #fffdf8;
+  --blue: #184f89;
+  --gold: #ffd276;
+  --line: #d8d6cb;
+  --muted: #485565;
+  --accent: #b63822;
+  --serif: Georgia, "Times New Roman", "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", STSong, SimSun, serif;
+  --sans: "Helvetica Neue", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+* { box-sizing: border-box }
+html[lang=en] { --sans: "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif }
+[hidden] { display:none !important }
+body,h1,h2,h3,p { margin:0 }
+body {
+  color:var(--ink);
+  background:var(--paper);
+  font:16px/1.6 var(--sans);
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+.wrap { width:min(90%,1272px); margin:auto }
+a { color:inherit; text-decoration:none }
+img { display:block; max-width:100%; height:auto }
+button { border:0; font:inherit; background:none; color:inherit; cursor:pointer; padding:0 }
+button,a { -webkit-tap-highlight-color:transparent; touch-action:manipulation }
+:focus-visible { outline:3px solid #b53d20; outline-offset:5px }
+header :focus-visible { outline-color:var(--gold) }
+::selection { background:var(--gold); color:var(--ink) }
+.ic { flex:none; display:inline-block; width:1.14em; height:1.14em; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linecap:round; stroke-linejoin:round; vertical-align:middle }
+.ic-diagonal { width:.86em; height:.86em; stroke-width:1.9 }
+.sprite { position:absolute; overflow:hidden }
+.sr,.skip:not(:focus) { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; white-space:nowrap }
+.skip:focus { position:fixed; z-index:10; padding:8px; background:var(--gold) }
+/* A quiet counter above a panoramic painted sky */
+header { background:var(--sky); color:var(--paper) }
+nav, .navlinks, .navlinks a, .maker, .kicker, .entrances, .entrances>*, .ribbon, .ribbon h2, .paths, .paths a, footer, footer a, .postscript, .postscript>a, #again, .modalbar, .modalbar>span { display:flex; align-items:center }
+nav { height:70px; justify-content:space-between }
+.maker { font:italic bold 32px/1 var(--serif); letter-spacing:-1px; gap:10px }
+.maker img { transform:rotate(-8deg) }
+.navlinks { gap:34px; font-size:14px }
+.navlinks a { gap:.3em; min-height:42px; font-weight:500; white-space:nowrap }
+.navlinks .ic { color:var(--gold) }
+#language { border-left:1px solid #485365; padding-left:27px; min-height:1.35em; font-family:var(--mono) }
+.scene { background:var(--sky); isolation:isolate; position:relative; overflow:hidden }
+.landscape { position:absolute; inset:0 0 0 24%; z-index:-1 }
+.landscape img { width:100%; height:100%; object-fit:cover; object-position:6% center }
+.landscape:after { position:absolute; content:""; inset:0; background:linear-gradient(90deg,var(--sky) 0%,rgba(11,27,50,.94) 4%,rgba(11,27,50,.63) 10%,transparent 22%) }
+.intro { min-height:clamp(370px,28.8vw,475px); display:flex; flex-direction:column; align-items:flex-start; justify-content:center; padding:28px 0 46px }
+.kicker { font:600 12px/1.5 var(--mono); text-transform:uppercase; letter-spacing:2.1px; color:var(--gold); gap:10px; margin-bottom:19px }
+.kicker .ic { width:20px; height:20px }
+h1 { font:700 clamp(60px,5.6vw,87px)/1.14 var(--serif); color:#fffaf1; letter-spacing:.03em }
+.intro p { margin-top:18px; font-size:clamp(15px,1.17vw,18px); line-height:1.85; color:#eceef1 }
+.entrances { margin-top:28px; gap:24px; font-weight:600; font-size:15px }
+.entrances>* { gap:9px; min-height:46px }
+.gold { color:var(--sky); background:var(--gold); padding:0 20px; border-radius:7px; box-shadow:0 3px 0 #be823a }
+.gold .ic { width:21px; height:21px }
+#choose { color:#fffaf2; padding:0 2px }
+#choose .ic { color:var(--gold); transform:rotate(-16deg); width:21px; height:21px }
+:lang(en) h1 { font-size:clamp(59px,5.1vw,78px); line-height:.92; letter-spacing:-.04em; font-weight:normal }
+html[lang=en] .intro p { line-height:1.55; font-size:17px }
+html[lang=en] .intro { padding-block:22px 39px }
+html[lang=en] .kicker { margin-bottom:14px }
+/* Individual stalls */
+main:focus { outline:none }
+.ribbon { justify-content:space-between; gap:14px; padding:42px 0 18px; border-bottom:1px solid var(--line); margin-bottom:26px }
+.ribbon h2 { font:700 27px/1.2 var(--serif); gap:11px }
+.ribbon h2 .ic { color:var(--accent); width:23px; height:23px }
+.filters { display:flex; align-items:center; gap:clamp(20px,2.3vw,36px); color:var(--muted) }
+.filters button { white-space:nowrap; font-size:15px; position:relative; line-height:36px }
+.filters sup { font:11px var(--mono); margin-left:4px; top:-.38em; vertical-align:baseline; position:relative }
+.filters button[aria-pressed=true] { font-weight:700; color:var(--accent) }
+.filters button[aria-pressed=true]:after { content:""; display:block; height:3px; background:currentColor; position:absolute; bottom:-20px; width:100% }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); column-gap:clamp(22px,2.4vw,36px); row-gap:45px; min-height:300px }
+.stall { display:flex; flex-direction:column; min-width:0; scroll-margin:24px }
+.stall:target { outline:2px solid #b83c244d; outline-offset:10px; border-radius:10px }
+.display { position:relative; display:block; overflow:hidden; border-radius:10px; aspect-ratio:1.62; background:#f3eee2 }
+.display:after { content:""; inset:0; position:absolute; pointer-events:none; border-radius:inherit; box-shadow:inset 0 0 0 1px #17284720 }
+.display img { width:100%; height:100%; object-fit:cover }
+[data-art="rough-anime-doodle"] .display, #rough-anime-doodle .display { display:grid; grid-template-columns:repeat(2,50%) }
+[data-art="cineweave"] .display, #cineweave .display { display:flex; flex-direction:column; justify-content:center; gap:4%; padding:5% 3%; background:#1c2530 }
+[data-art="cineweave"] img, #cineweave img { height:auto; object-fit:contain }
+.ticket { display:flex; justify-content:space-between; align-items:center; gap:4px; margin-top:18px; color:var(--muted); font:12px/1.4 var(--mono); letter-spacing:.035em }
+.ticket i { color:var(--accent); font-style:normal }
+.ticket .type { font-size:11px; letter-spacing:0 }
+h3 { margin-top:6px; font:700 clamp(24px,1.8vw,29px)/1.4 var(--serif) }
+.pitch,.whisper { font-size:15px; line-height:1.75; color:var(--muted); margin:7px 0 17px; max-width:35em; text-wrap:balance }
+html[lang=en] .pitch { line-height:1.55; font-size:16px }
+.paths { border-top:1px solid var(--line); margin-top:auto; padding-top:10px; justify-content:space-between; font-size:14px }
+.paths a { gap:7px; min-height:34px }
+.play { color:var(--blue); font-weight:700 }
+.star { font-size:13px; color:#384862; white-space:nowrap }
+.star .ic { width:17px; height:17px; color:#92570b }
+.postscript { margin:64px 0 4px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:39px 0; gap:28px }
+.postscript h2 { font:700 25px/1.4 var(--serif) }
+.postscript p { color:var(--muted); margin:8px 0 0; font-size:15px }
+.postscript img { transform:rotate(-9deg) }
+.postscript>a { color:var(--accent); white-space:nowrap; margin-left:auto; gap:8px; font-weight:600 }
+footer.wrap { gap:25px; color:var(--muted); font-size:13px; padding:24px 0 42px }
+footer.wrap a { gap:3px }
+footer span { margin-right:auto }
+footer span a { display:inline }
+/* The host's pick */
+body:has(dialog[open]) { overflow:hidden }
+dialog { max-width:min(92vw,454px); width:100%; border:0; max-height:92dvh; border-radius:15px; color:var(--ink); background:var(--paper-light); padding:0 23px 19px; box-shadow:0 18px 120px #09152975 }
+dialog::backdrop { background:#061224c4 }
+.modalbar { justify-content:space-between; padding:13px 0; font-weight:600; font-size:14px }
+.modalbar>span { gap:10px; color:var(--accent) }
+.modalbar .ic { width:21px; height:21px }
+#close { height:40px; width:40px }
+.whisper { color:var(--ink); margin:9px 0 21px; font-size:16px }
+#again { margin:15px auto 0; color:var(--blue); padding:6px 14px; gap:6px; font-size:14px }
+#again .ic { color:var(--accent) }
+@media (hover:hover) {
+  .navlinks a:hover,#choose:hover { color:var(--gold) }
+  .maker:hover img { transform:rotate(8deg) }
+  .gold:hover { background:#ffe2a3 }
+  #choose:hover .ic { transform:rotate(6deg) }
+  .display:hover { outline:2px solid #b33a23; outline-offset:3px }
+  .paths a:hover,footer a:hover,.filters button:hover,.postscript a:hover,#again:hover { color:var(--accent) }
+  .star:hover .ic { fill:var(--gold) }
+}
+@media (min-width:1720px) {
+ .landscape { left:calc(50% - 380px) }
+}
+@media (max-width:1100px) {
+ .landscape { left:27% }
+ .landscape img { object-position:9% center }
+ .landscape:after { background:linear-gradient(90deg,var(--sky) 0%,rgba(11,27,50,.86) 6%,transparent 20%) }
+ .intro { min-height:345px }
+ .intro p { font-size:15px }
+ .entrances { gap:18px; font-size:14px }
+ .ticket { letter-spacing:0; font-size:11px }
+ .kicker { font-size:11px; letter-spacing:1.7px }
+ .gold { padding-inline:15px }
+}
+@media (max-width:955px) {
+ .grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+ .landscape { left:33% }
+ .intro { min-height:330px; padding-bottom:32px }
+ h1 { font-size:54px }
+ :lang(en) h1 { font-size:52px }
+ html[lang=en] .intro p { font-size:15px }
+ .filters { gap:16px }
+ .filters button { font-size:14px }
+ .postscript { gap:18px }
+ .ribbon h2 { font-size:24px; gap:7px }
+}
+@media (max-width:760px) {
+ nav { height:58px }
+ .maker { font-size:27px; gap:6px }
+ .maker img { width:32px; height:32px }
+ .navlinks { font-size:13px; gap:18px }
+ #language { padding-left:17px }
+ .landscape { position:relative; inset:auto; height:clamp(195px,46vw,285px) }
+ .landscape img { object-position:22% 54% }
+ .landscape:after { background:linear-gradient(0deg,var(--sky),transparent 26%) }
+ .intro,html[lang=en] .intro { padding:0 0 32px; min-height:0; margin-top:-17px }
+ h1,:lang(en) h1 { font-size:clamp(40px,8.9vw,55px); line-height:1.08 }
+ :lang(en) h1 br { display:none }
+ :lang(en) h1 { font-size:clamp(30px,7.9vw,46px) }
+ .kicker,html[lang=en] .kicker { font-size:10px; margin-bottom:11px }
+ .kicker .ic { width:17px; height:17px }
+ .intro p,html[lang=en] .intro p { font-size:15px; line-height:1.7; margin-top:12px }
+ .entrances { margin-top:18px; gap:24px }
+ .entrances>* { min-height:44px }
+ .ribbon { flex-direction:column; align-items:stretch; padding:28px 0 8px; gap:13px; margin:0 0 20px }
+ .ribbon h2 { font-size:24px }
+ .filters { gap:12px; justify-content:space-between }
+ .filters button[aria-pressed=true]:after { bottom:-10px }
+ .filters button { line-height:40px }
+ .filters sup { font-size:10px }
+ .postscript { display:grid; grid-template-columns:50px 1fr; gap:18px; margin-top:42px; padding:28px 0 }
+ .postscript h2 { font-size:21px }
+ .postscript img { align-self:start }
+ .postscript>a { grid-column:2; margin-left:0; font-size:15px }
+ footer.wrap { gap:12px; flex-wrap:wrap; font-size:12px }
+}
+@media (max-width:600px) {
+ .grid { grid-template-columns:1fr; row-gap:35px }
+ .ticket { font-size:12px; margin-top:15px }
+ .pitch { margin-bottom:13px }
+ .paths { padding-top:6px }
+ .paths a { min-height:40px }
+ .navlinks { gap:14px }
+ .navlinks a { gap:2px }
+ .filters { gap:4px }
+ html[lang=en] .filters button { font-size:13px }
+ .postscript { gap:12px; grid-template-columns:44px minmax(0,1fr) }
+ .postscript p { font-size:14px }
+ dialog { padding-inline:17px }
+}
+@media (max-width:410px) {
+ .filters button { font-size:13px }
+ .filters sup { margin-left:2px }
+ .postscript h2 { font-size:19px }
+ .navlinks { font-size:12px }
+ #language { padding-left:12px }
+}
+@media (max-width:374px) {
+ .navlinks .ic { display:none }
+ .filters sup { display:none }
+ .navlinks { gap:10px }
+ .maker { font-size:24px; gap:4px }
+ .maker img { width:27px; height:27px }
+ .intro p,html[lang=en] .intro p { font-size:14px }
+ .filters button,html[lang=en] .filters button { font-size:12px }
+ .entrances { gap:15px; font-size:13px }
+ .entrances>* { gap:6px }
+ .gold { padding-inline:13px }
+ .postscript { grid-template-columns:1fr }
+ .postscript img { display:none }
+ .postscript>a { grid-column:1 }
+}
+@media (prefers-reduced-motion:reduce) {
+ *,*::before,*::after { transition:none!important; animation:none!important }
+}
