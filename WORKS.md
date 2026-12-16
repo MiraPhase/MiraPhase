@@ -50,9 +50,13 @@
 
 ## 带回家 · Take the source home
 
+[**下载白猫夜市九件套 · ZIP，20.1 MiB**](https://github.com/MiraPhase/MiraPhase/releases/download/night-market-v1.0.0/Mira-Night-Market.zip)　·　[版本和校验值](https://github.com/MiraPhase/MiraPhase/releases/tag/night-market-v1.0.0)
+
+完整解压，双击 `START-HERE.html`。电台、花园、调音台和桌钟可以直接离线打开，其他项目有单独的启动说明。For the English guide open `English.html`.
+
 只想带走一个项目，可以在仓库的 **Code → Download ZIP** 下载当前源码。安装扩展请用上面的扩展下载入口。
 
-想一次取回这九个项目的首批公开版本，可以先查看并保存 [take-home.py](https://github.com/MiraPhase/MiraPhase/blob/main/take-home.py)，用 Python 3.9 或更高版本在脚本所在目录运行。
+习惯用终端的话，可以先查看并保存 [take-home.py](https://github.com/MiraPhase/MiraPhase/blob/main/take-home.py)，用 Python 3.9 或更高版本在脚本所在目录运行。
 
 ```sh
 python3 take-home.py --list

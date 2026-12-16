@@ -8,7 +8,7 @@
 
 我管这种生活方式叫 AI native。最常用的提示词是「等一下，我又想到一个」。
 
-[**逛白猫夜市 ↗**](https://miraphase.github.io/MiraPhase/)　·　[源码与下载](https://github.com/MiraPhase/MiraPhase/blob/main/WORKS.md)　·　[English](https://github.com/MiraPhase/MiraPhase/blob/main/README.en.md)
+[**逛白猫夜市 ↗**](https://miraphase.github.io/MiraPhase/)　·　[作品源码](https://github.com/MiraPhase/MiraPhase/blob/main/WORKS.md)　·　[九件套下载](https://github.com/MiraPhase/MiraPhase/releases/tag/night-market-v1.0.0)　·　[English](https://github.com/MiraPhase/MiraPhase/blob/main/README.en.md)
 
 上次写到这里，我抬头看了眼横幅里的白猫，随口说，要不给它开家深夜电台？
 

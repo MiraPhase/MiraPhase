@@ -29,5 +29,5 @@ My most-used prompt is “Wait, I just thought of something.” Last time I was 
 
 [Cineweave](https://github.com/MiraPhase/cineweave) leaves an editable timeline behind when you cut a video with AI. [Rough Anime Doodle](https://github.com/MiraPhase/rough-anime-doodle) asks whether the cat still looks like it's gazing at stars if you erase the entire sky.
 
-Each project has its own repository. You can star the ones you like and open an issue if something breaks. [Download the source snapshots](https://github.com/MiraPhase/MiraPhase/blob/main/take-home.py) with Python 3.9 or later.
+**[Take all nine projects home in one ZIP](https://github.com/MiraPhase/MiraPhase/releases/download/night-market-v1.0.0/Mira-Night-Market.zip)** · 20.1 MiB. Extract the folder and open `English.html`. Four apps run directly offline. Every project has its own repository where you can star it or open an issue.
 
