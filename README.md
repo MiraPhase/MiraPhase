@@ -1,15 +1,30 @@
-![A white cat in a red scarf watches a river of stars over the valley](starry.jpg)
+![一只系着红围巾的白猫，坐在石墙上看星星](starry.jpg)
 
-### Hi, I’m Mira. 你好，我是 Mira。
+## 嗨，我是 Mira。
 
-I turn questions about circuits and energy into small experiments you can see and play with.
+我用 AI 省下两个小时，又花了四个小时，跟它一起做了个原本压根没打算做的东西。
 
-我喜欢给公式装上一个旋钮。转一转，看波峰往哪边走，看看直觉和计算是不是一致。
+**血赚。**
 
-#### 01　·　两条波相加，什么时候会安静下来？
+我管这种生活方式叫 AI native。最常用的提示词是「等一下，我又想到一个」。
 
-![Two sine waves cycling through a full turn of relative phase](phase.gif)
+比如，刚才还在请 AI 帮我改这段自我介绍，写到一半，我盯着上面那只猫，突然很想给它做个深夜电台。
 
-盯住左边的两个圆点，把它们相对中线的高度加起来。相位差为 **90°** 时，一个在波峰，一个刚好过零。到了 **180°**，两条波在每个位置的高度都互为相反数，相加就得到一条水平线。
+> **我**　听众来信说睡不着，主播怎么办？  
+> **AI**　放点舒缓的音乐？  
+> **我**　我觉得它会先把信推下桌子。
 
-[打开实验源码 · Python / Tk](https://github.com/MiraPhase/MiraPhase/blob/main/phase.py)　·　下载后运行 `python phase.py`，拖动滑块就能看到白色的合成波。
+我喜欢一个念头刚冒出来的那几分钟。它还不用证明自己有什么用，我也还不知道怎么做，但已经迫不及待想看看它跑起来的样子了。
+
+如果你也有个「说出来可能有点傻」的点子，坐我旁边。**我最爱听这种开头。**
+
+<details>
+<summary>点这里摸一下主播</summary>
+
+<br>
+
+喵。
+
+你刚才把音量调到了最大。现在整个山谷都知道你还没睡了。
+
+</details>
