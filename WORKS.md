@@ -1,6 +1,6 @@
 # Mira 的作品架 · Projects
 
-[回到主页](https://github.com/MiraPhase)　·　[白猫交班本](LOG.md)　·　[English](README.en.md)
+[**逛白猫夜市**](https://miraphase.github.io/MiraPhase/)　·　[回到主页](https://github.com/MiraPhase)　·　[白猫交班本](LOG.md)　·　[English](README.en.md)
 
 点图片直接玩，点仓库名看源码。想下次回来，就在喜欢的那个仓库右上角点 **Star**。
 
@@ -16,6 +16,13 @@
 |---|---|
 | [![花田里的猫和今天的五组花](garden.png)](https://miraphase.github.io/formfall-garden/) | [![红白灯塔和木刻版画工具](https://raw.githubusercontent.com/MiraPhase/tidepost/main/media/press.jpg)](https://miraphase.github.io/tidepost/) |
 | [种花](https://miraphase.github.io/formfall-garden/) · 五步，一天一题。<br>One garden per day. | [做明信片](https://miraphase.github.io/tidepost/) · 可以真的打印出来。<br>A print-ready postcard press. |
+
+## 休息一分钟，或者专注十五分钟
+
+| [小蛇过节](https://github.com/MiraPhase/little-festive-snake) | [子午钟](https://github.com/MiraPhase/meridian-clock) |
+|---|---|
+| [![小蛇在雪地里等着开饭](https://raw.githubusercontent.com/MiraPhase/little-festive-snake/main/media/welcome.jpg)](https://miraphase.github.io/little-festive-snake/) | [![象牙白的 CF-01 机械感桌钟](https://raw.githubusercontent.com/MiraPhase/meridian-clock/main/media/clock.jpg)](https://miraphase.github.io/meridian-clock/) |
+| [玩一局](https://miraphase.github.io/little-festive-snake/) · [下载](https://github.com/MiraPhase/little-festive-snake/releases/latest)<br>六个节日，三十种点心。<br>Six holidays, one minute per round. | [打开桌钟](https://miraphase.github.io/meridian-clock/) · [下载](https://github.com/MiraPhase/meridian-clock/releases/latest)<br>按空格、1、空格开始倒计时。<br>An offline clock and focus timer. |
 
 ## 装进浏览器
 
@@ -40,6 +47,21 @@
 
 [**粗糙日系涂鸦 · Rough Anime Doodle**](https://github.com/MiraPhase/rough-anime-doodle) · [下载](https://github.com/MiraPhase/rough-anime-doodle/releases/latest)  
 把「画得像一点」拆成具体的取舍。[看白猫的前后对照](LOG.md)。*A reference-preserving doodle workflow with the actual prompt and output.*
+
+## 带回家 · Take the source home
+
+只想带走一个项目，可以在仓库的 **Code → Download ZIP** 下载当前源码。安装扩展请用上面的扩展下载入口。
+
+想一次取回这九个项目的首批公开版本，可以先查看并保存 [take-home.py](https://github.com/MiraPhase/MiraPhase/blob/main/take-home.py)，用 Python 3.9 或更高版本在脚本所在目录运行。
+
+```sh
+python3 take-home.py --list
+python3 take-home.py --all
+```
+
+脚本把源码保存到当前目录下的 `Mira-projects`，按固定版本和 SHA-256 校验，跳过已有项目。它不会安装或运行下载的代码。Windows 上可以用 `py -3` 替代 `python3`。
+
+The script downloads pinned source snapshots and skips existing folders. Use `git clone` for current code and history. Browser data, personal files and unfinished experiments are outside these snapshots.
 
 ---
 

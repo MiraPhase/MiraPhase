@@ -8,6 +8,8 @@
 
 我管这种生活方式叫 AI native。最常用的提示词是「等一下，我又想到一个」。
 
+[**逛白猫夜市 ↗**](https://miraphase.github.io/MiraPhase/)　·　[源码与下载](https://github.com/MiraPhase/MiraPhase/blob/main/WORKS.md)　·　[English](https://github.com/MiraPhase/MiraPhase/blob/main/README.en.md)
+
 上次写到这里，我抬头看了眼横幅里的白猫，随口说，要不给它开家深夜电台？
 
 **它今晚值班。**　[▶ 去听 Mira FM](https://miraphase.github.io/mira-fm/)　·　[拆一封信](https://miraphase.github.io/mira-fm/#letter-7)　·　[看电台源码](https://github.com/MiraPhase/mira-fm)
@@ -29,7 +31,7 @@
 
 跟 AI 一起剪视频时，我想知道它为什么在这里切了一刀，就做了 [**映序**](https://github.com/MiraPhase/cineweave)。想知道把夜空擦掉，猫还像不像在看星星，可以看[**这次涂鸦实验**](https://github.com/MiraPhase/rough-anime-doodle)。
 
-[全部作品与源码](https://github.com/MiraPhase/MiraPhase/blob/main/WORKS.md)　·　[白猫交班本](https://github.com/MiraPhase/MiraPhase/blob/main/LOG.md)　·　[English](https://github.com/MiraPhase/MiraPhase/blob/main/README.en.md)
+**[白猫交班本](https://github.com/MiraPhase/MiraPhase/blob/main/LOG.md)**　为什么要把一首曲子的尾巴接到开头，为什么把花种错也能收到提示，还有白猫的星星藏在哪儿。
 
 <details>
 <summary>点这里摸一下主播</summary>

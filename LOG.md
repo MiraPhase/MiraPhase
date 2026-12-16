@@ -1,6 +1,6 @@
 # 白猫交班本
 
-[回到 Mira](https://github.com/MiraPhase)　·　[作品目录](WORKS.md)　·　[边听边看](https://miraphase.github.io/mira-fm/)
+[回到 Mira](https://github.com/MiraPhase)　·　[逛夜市](https://miraphase.github.io/MiraPhase/)　·　[作品目录](WORKS.md)　·　[边听边看](https://miraphase.github.io/mira-fm/)
 
 ## 01　第一份工作，夜班
 
@@ -16,7 +16,7 @@
 
 ### 三首小曲怎么长出来的
 
-[乐谱](https://github.com/MiraPhase/mira-fm/blob/main/tools/score.py)里有一行 `bar = [6, 5, 7][k]`。每一首走八小节，第一首每小节六秒，正好四十八秒。第二首走快一点，第三首留多一点空隙。
+[乐谱](https://github.com/MiraPhase/mira-fm/blob/main/tools/score.py)里有一行 `bar=[6,5,7][k]`。每一首走八小节，第一首每小节六秒，正好四十八秒。第二首走快一点，第三首留多一点空隙。
 
 尾音落在曲子之外怎么办？把那一截绕回开头。下次听到第一拍时，前一拍的声音已经在房间里了。
 
@@ -41,4 +41,14 @@
 它们在眼睛里。
 
 [当时用的两段提示词](https://github.com/MiraPhase/rough-anime-doodle/blob/main/references/cat.md)
+
+## 04　白猫的随机数
+
+我给[夜市](https://miraphase.github.io/MiraPhase/)加了一个按钮，叫「让猫挑一个」。
+
+要是每次都重新抽，连着三次抽到它自己的电台，数学上完全说得通。观众可能会觉得这里面有什么利益往来。
+
+所以现在它把摊位写在纸条上，洗一遍，抽一张少一张。抽完再洗。如果下一轮第一张碰巧是刚才那张，就塞回去换一张。点「小游戏」再让它挑，它只能在花园和小蛇里选。
+
+这套[抽签代码](https://github.com/MiraPhase/MiraPhase/blob/main/docs/market.js)很短。白猫表示要保留申诉权。
 

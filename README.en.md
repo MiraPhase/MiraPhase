@@ -6,6 +6,8 @@ AI saved me two hours. I spent four of them building something I hadn't planned 
 
 **Excellent deal.**
 
+[**Visit the Night Market ↗**](https://miraphase.github.io/MiraPhase/en.html) · [Projects and source](WORKS.md) · [中文](README.md)
+
 My most-used prompt is “Wait, I just thought of something.” Last time I was editing this page, I looked up at the cat and wondered if it would like to host a midnight radio show.
 
 [**It's on the air.**](https://miraphase.github.io/mira-fm/) · [Look behind the desk](https://github.com/MiraPhase/mira-fm)
@@ -18,6 +20,8 @@ My most-used prompt is “Wait, I just thought of something.” Last time I was 
 - [Formfall Garden](https://miraphase.github.io/formfall-garden/) gives you five patches of flowers and one new plot each day. Tap EN to play in English.
 - [Tidepost Press](https://miraphase.github.io/tidepost/) turns a photo and a few words into a postcard you can actually fold. The controls are in Chinese.
 - [Stillroom](https://miraphase.github.io/stillroom/) lets you decide how much wind belongs in tonight's rain. Try P2.
+- [Little Snake](https://miraphase.github.io/little-festive-snake/) lets you eat your way through six holidays in sixty-second rounds. Pet the snake five times before you start.
+- [Meridian Clock](https://miraphase.github.io/meridian-clock/) is a desk clock with a second job. Press Space, 1, Space for fifteen quiet minutes.
 
 ### Things you can take home
 
@@ -25,5 +29,5 @@ My most-used prompt is “Wait, I just thought of something.” Last time I was 
 
 [Cineweave](https://github.com/MiraPhase/cineweave) leaves an editable timeline behind when you cut a video with AI. [Rough Anime Doodle](https://github.com/MiraPhase/rough-anime-doodle) asks whether the cat still looks like it's gazing at stars if you erase the entire sky.
 
-[All projects](WORKS.md) · [中文](README.md)
+Each project has its own repository. You can star the ones you like and open an issue if something breaks. [Download the source snapshots](https://github.com/MiraPhase/MiraPhase/blob/main/take-home.py) with Python 3.9 or later.
 
